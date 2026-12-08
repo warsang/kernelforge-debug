@@ -10,3 +10,6 @@ npm install @kernelforge/windbg-web @kernelforge/debugger-ui
 ```
 
 Ghidra wasm vendoring: `npm run vendor:ghidra` (tools/build-ghidra-wasm.mjs) -> `apps/web/public/vendor/ghidra/` (untracked).
+
+By the author of [Merovea Cyber](https://cyber.merovea.tech) — automated
+penetration testing with proof.
